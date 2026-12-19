@@ -1,3 +1,5 @@
+> This repository is no longer maintained. We now use the inference monorepo: [tinfoilsh/inference](https://github.com/tinfoilsh/inference).
+
 # confidential-glm5-3-nvfp4
 
 vLLM 0.31.0 image for GLM-5.3 (Inferact NVFP4) on 4x NVIDIA B300 with
